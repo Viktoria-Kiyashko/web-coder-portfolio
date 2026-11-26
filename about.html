@@ -1,207 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="main.css">
-    <link rel="stylesheet" href="about.css">
-    <title>Web/Front-dev</title>
-</head>
-<body>
-    <header class="header">
-    <div class="logo">
-      <svg width="114" height="64" viewBox="0 0 114 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M49.5 0L21.5 32.5L36.0752 48.6369L49.5 63.5H28L0 32.5L28 0H49.5Z" fill="url(#paint0_linear_3_28)"/>
-<path d="M62.5 0H84.5L113.5 32.5L84.5 63.5H62.5L91 32.5L76.009 15.405L62.5 0Z" fill="url(#paint1_linear_3_28)"/>
-<path d="M36.0752 48.6369L49.5 63.5L76.009 15.405L62.5 0L36.0752 48.6369Z" fill="url(#paint2_linear_3_28)"/>
-<path d="M28 63.5L36 48.5L49.5 63.5H28Z" fill="#B4A9EB"/>
-<path d="M62.5 0H84.5L76 15.5L62.5 0Z" fill="#8059F9"/>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Обо мне | Портфолио</title>
+        <link rel="stylesheet" href="site.css">
+        <link rel="stylesheet" href="home.css">
+    </head>
+    <body>
+        <header class="site-header"><a class="brand" href="index.html" aria-label="Главная"><svg fill="none" height="64" viewbox="0 0 114 64" width="114" xmlns="http://www.w3.org/2000/svg">
+<path d="M49.5 0L21.5 32.5L36.0752 48.6369L49.5 63.5H28L0 32.5L28 0H49.5Z" fill="url(#paint0_linear_3_28)"></path>
+<path d="M62.5 0H84.5L113.5 32.5L84.5 63.5H62.5L91 32.5L76.009 15.405L62.5 0Z" fill="url(#paint1_linear_3_28)"></path>
+<path d="M36.0752 48.6369L49.5 63.5L76.009 15.405L62.5 0L36.0752 48.6369Z" fill="url(#paint2_linear_3_28)"></path>
+<path d="M28 63.5L36 48.5L49.5 63.5H28Z" fill="#B4A9EB"></path>
+<path d="M62.5 0H84.5L76 15.5L62.5 0Z" fill="#8059F9"></path>
 <defs>
-<linearGradient id="paint0_linear_3_28" x1="113" y1="10.6704" x2="18.8517" y2="63" gradientUnits="userSpaceOnUse">
-<stop stop-color="#B4A9EB"/>
-<stop offset="1" stop-color="#8059F9"/>
-</linearGradient>
-<linearGradient id="paint1_linear_3_28" x1="113" y1="10.6704" x2="18.8517" y2="63" gradientUnits="userSpaceOnUse">
-<stop stop-color="#B4A9EB"/>
-<stop offset="1" stop-color="#8059F9"/>
-</linearGradient>
-<linearGradient id="paint2_linear_3_28" x1="113" y1="10.6704" x2="18.8517" y2="63" gradientUnits="userSpaceOnUse">
-<stop stop-color="#B4A9EB"/>
-<stop offset="1" stop-color="#8059F9"/>
-</linearGradient>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_3_28" x1="113" x2="18.8517" y1="10.6704" y2="63">
+<stop stop-color="#B4A9EB"></stop>
+<stop offset="1" stop-color="#8059F9"></stop>
+</lineargradient>
+<lineargradient gradientunits="userSpaceOnUse" id="paint1_linear_3_28" x1="113" x2="18.8517" y1="10.6704" y2="63">
+<stop stop-color="#B4A9EB"></stop>
+<stop offset="1" stop-color="#8059F9"></stop>
+</lineargradient>
+<lineargradient gradientunits="userSpaceOnUse" id="paint2_linear_3_28" x1="113" x2="18.8517" y1="10.6704" y2="63">
+<stop stop-color="#B4A9EB"></stop>
+<stop offset="1" stop-color="#8059F9"></stop>
+</lineargradient>
 </defs>
-</svg>
+</svg></a>
+<button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Меню">☰</button>
+<nav id="site-nav"><a href="index.html">Главная</a><a href="about.html" aria-current="page">Обо мне</a>
+    <a href="projects.html">Проекты</a><a href="learning.html">Мой путь</a><a href="contact.html">Контакты</a>
+</nav>
+</header>
+<main class="home-layout">
+    <div class="home-hero">
+        <img id="about-photo" class="home-portrait" src="img/photo.jpg" alt="Моё фото">
+        <div><span class="home-label">ОБО МНЕ</span>
+            <h1 id="about-title">Давай познакомимся ближе.</h1>
+            <p id="about-description">Изучаю разработку, проектирование и цифровой дизайн.</p>
+            <a class="home-link" href="path/Rezyume_Kiyashko_v.docx" download>Скачать резюме ↓</a>
+            <div class="home-study"><span class="home-label">МОЙ ИНСТРУМЕНТАРИЙ</span>
+                <div class="home-tags" id="about-tags">
 
+                </div>
+            </div>
+        </div>
     </div>
-   
-        <div class="burger" id="burger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-     
-    <ul class="menu" id="menu">
-      <li><a href="index.html">Главная</a></li>
-      <li><a href="about.html">Обо мне</a></li>
-      <li><a href="path/Rezyume_Kiyashko_v.docx" download>Быстрое резюме</a></li>
-      <li><a href="contact.html">Контакты</a></li>
-    </ul>
-    
-  </header>
-   <div class="side-button">
-    <svg viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="40" />
-    </svg>
-  </div>
-  
-<div class="menu-overlay" id="menuOverlay"></div>
-  <div class="portfolio-menu" id="portfolioMenu">
-    <ul class="portfolio-list" id="portfolioList">
-        <li class="portfolio-item">
-      <a href="works-3d.html">3D</a>
-    </li>
-      <li class="portfolio-item active">
-        <a href="grafic_adobe.html">Графика</a>
-      </li>
-        <li class="portfolio-item">
-      <a href="works-web.html">Вёрстка</a>
-    </li>
-      <li class="portfolio-item">Игры</li>
-     
-      <li class="portfolio-item">Фото</li>
-    </ul>
-  </div>
-  
-  <div class="mobile-button">
-    <svg viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="40" />
-    </svg>
-  </div>
-    <main class="about-feed">
-<div id="cms-posts" class="cms-posts"></div>
-      <article class="post" >
-    <div class="post-header">
-      <span class="tag">#life</span>
-      <span class="tag">#work</span>
-      <span class="tag">#career</span>
-    </div>
+    <section class="home-directions">
+        <span class="home-label">ЛИЧНЫЙ БЛОГ</span>
+        <h2>Истории и наблюдения</h2>
+        <div class="project-grid" id="blog-list" aria-live="polite">
 
-    <img src="img/ЮСТО.jpg">
-
-    <p>
-      Проработав на заводе полгода, наконец-то уволилась в начале мая и перешла в отважные ряды контен-менеджеров,
-      которые пытаются вести неравный бой с ИИ и доказать, что человека всё равно не заменить. 
-      Работаю на данный момент в компании ЮСТО, которая не славится хорошей репутацией, да и от меня требуют всё генерировать
-      в нейронках (даже изображения каких-то деталей от станков или сами станки, которые можно было бы сделать и в 3D),
-      но стараюсь писать ручками и набираться опыта. И параллельно верю, что всё таки смогу добиться каких-то успехов 
-      и когда-то увижу ту большую зп айтишника, о которой многие рассказывают, у себя на карточке. Ещё и 1С осваиваю, практику прохожу,
-      Вот подумываю добавить и этот пунктик в свою менюшку
-    </p>
-  </article>
-
-  <article class="post" >
-    <div class="post-header">
-      <span class="tag">#life</span>
-      <span class="tag">#Kaliningrad</span>
-    </div>
-
-    <img src="img/photo.jpg">
-
-    <p>
-      Ездили в Советск, по пути заехали на бескрайнее поле желтых цветов
-    </p>
-  </article>
-    <article class="post" >
-    <div class="post-header">
-      <span class="tag">#life</span>
-      <span class="tag">#3d</span>
-    </div>
-
-    <img src="img/персонаж.jpg">
-
-    <p>
-      Персонажа в студию.  
-      Экспериментирую с освещением и формами.
-    </p>
-  </article>
-    <article class="post" >
-    <div class="post-header">
-      <span class="tag">#life</span>
-      <span class="tag">#3d</span>
-    </div>
-
-    <img src="img/interer1.jpg">
-
-    <p>
-      Сегодня закончила новый 3D концепт.  
-      Экспериментировала с освещением и формами.
-    </p>
-  </article>
-    <article class="post" >
-    <div class="post-header">
-      <span class="tag">#VSCode</span>
-      <span class="tag">#html</span>
-    </div>
-
-    <img src="img/VSCode.jpg">
-
-    <p>
-      Процесс создания годного портфолио.  
-      А вдруг заказы после этого попрут?
-    </p>
-  </article>
-  <article class="post" >
-  <div class="post-header">
-    <span class="tag">#3d</span>
-    <span class="tag">#concept</span>
-  </div>
-
-  <div class="post-images">
-    <img src="img/рендер_eeve_1.png" alt="Фото 1">
-    <img src="img/alfa1.png" alt="Фото 2">
-    <img src="img/alfa2.png" alt="Фото 3">
-  </div>
-
-  <p>
-    Новый 3D концепт, экспериментировала с освещением и нодами для тумана. 
-    Все фотографии демонстрируют разные ракурсы работы.
-  </p>
-</article>
-   <article class="post" >
-    <div class="post-header">
-      <span class="tag">#life</span>
-      <span class="tag">#sport</span>
-      <span class="tag">#GUTID</span>
-    </div>
-
-    <img src="img/GUTID.jpg">
-
-    <p>
-      Продам душу за ГУТИД.  
-      P.S. Зенитовская форма one love.
-    </p>
-  </article>
-
-<!-- Модальное окно -->
-<div class="modal" id="modal">
-  <div class="modal-content" id="modalContent">
-    <div class="modal-header">
-      <h2 id="modalTitle">Название поста</h2>
-      <span class="modal-close" id="modalClose">&times;</span>
-    </div>
-    <div class="modal-images" id="modalImages"></div>
-    <p id="modalText"></p>
-  </div>
-</div>
-
+        </div>
+    </section>
 </main>
- <script src="burger.js"></script>
-  <script src="menu_portfolio.js"></script>
-  <script src="scroll.js"></script>
-  <script src="scrollbar.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+<dialog id="blog-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><div id="blog-detail"></div></dialog>
+<footer class="site-footer"><span>Личное портфолио</span><a href="contact.html">Связаться ↗</a></footer>
+<script src="site.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked@16.4.1/lib/marked.umd.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
-<script src="about.js"></script>
-</body>
-</html>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script><script src="blog.js"></script></body></html>

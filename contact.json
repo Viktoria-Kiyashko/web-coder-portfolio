@@ -1,0 +1,15 @@
+{
+  "title": "Давай создадим что-нибудь интересное.",
+  "description": "Открыта к общению и совместным проектам.",
+  "photo": "img/photo_contact.jpg",
+  "links": [
+    {
+      "title": "Telegram",
+      "url": "https://t.me/mardu_live"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com/Viktoria-Kiyashko"
+    }
+  ]
+}

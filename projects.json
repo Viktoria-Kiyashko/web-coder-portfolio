@@ -1,0 +1,90 @@
+{
+  "entries": [
+    {
+      "title": "Landing Page",
+      "category": "web",
+      "description": "Адаптивная вёрстка, HTML и CSS,JS. От друзей поступила просьба разработать на скорую руку вкусный одностранничник для продаж beauty-услуг.Потихоньку движемся к завершнеию.",
+      "cover": "img/Brows_project.png",
+      "gallery": [
+        "img/Brows_project.png"
+      ],
+      "link": "https://viktoria-kiyashko.github.io/site-card/"
+    },
+    {
+      "title": "Учебный сайт",
+      "category": "web",
+      "description": "Flexbox, базовый JS. Разрабатывался для лабораторной работы.Ничего необычного, просто но со всем необходимым",
+      "cover": "img/city_project.png",
+      "gallery": [
+        "img/city_project.png"
+      ],
+      "link": "https://viktoria-kiyashko.github.io/site-card/index.html"
+    },
+    {
+      "title": "Тест по алгоритмам.",
+      "category": "web",
+      "description": "HTML, CSS, JavaScript, adaptive.  Теория, практика и дополнительная информация",
+      "cover": "img/algoritm_project.png",
+      "gallery": [
+        "img/algoritm_project.png"
+      ],
+      "link": "https://viktoria-kiyashko.github.io/algoritm_course/"
+    },
+    {
+      "title": "Погода в Вашем городе",
+      "category": "web",
+      "description": "React. Небольшой проектик на React в стиле минимализма, чтобы понимать как работают запросы.Чтобы просмотреть проект - оставьте запрос 😁",
+      "cover": "img/weather_project.png",
+      "gallery": [
+        "img/weather_project.png"
+      ],
+      "link": "https://weather-gdr4p4k91-viktorias-projects-9269bc25.vercel.app/"
+    },
+    {
+      "title": "3D Альфа-Банк",
+      "category": "3d",
+      "description": "Реалистичная сцена для шоу, созданная в Blender. Использовались Subdivision и текстуры.",
+      "cover": "img/alfa1.png",
+      "gallery": [
+        "img/alfa1.png",
+        "img/alfa2.png",
+        "img/рендер_eeve_1.png"
+      ],
+      "link": ""
+    },
+    {
+      "title": "Оружие из CS GO, Warface",
+      "category": "3d",
+      "description": "В свободное время практикую модельки для будущих шутеров.",
+      "cover": "img/оружие_3.jpg",
+      "gallery": [
+        "img/оружие_3.jpg",
+        "img/оружие_1.jpg",
+        "img/оружие_2.jpg"
+      ],
+      "link": ""
+    },
+    {
+      "title": "Интерьер",
+      "category": "3d",
+      "description": "Визуализация интерьера с освещением и материалами.",
+      "cover": "img/interer1.jpg",
+      "gallery": [
+        "img/interer1.jpg",
+        "img/interer2.jpg"
+      ],
+      "link": ""
+    },
+    {
+      "title": "Ретушь фотографии",
+      "category": "graphics",
+      "description": "Обработка фотографии в Adobe Photoshop: цветокоррекция, ретушь кожи, работа со светом и деталями.",
+      "cover": "./img/Восст_фото_ориг.jpg",
+      "gallery": [
+        "./img/Восст_фото_ориг.jpg",
+        "./img/Восст_фото_result.jpg"
+      ],
+      "link": ""
+    }
+  ]
+}

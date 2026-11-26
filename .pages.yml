@@ -1,59 +1,222 @@
-
 media:
   input: img/posts
   output: /web-coder-portfolio/img/posts
-
 content:
-  - name: posts
-    label: Мой блог
-    type: collection
-    path: posts
-    format: yaml-frontmatter
-    filename: "{primary}.md"
-
-    view:
-      fields: [title, date, category]
-      primary: title
-      sort: [date, title]
-      default:
-        sort: date
-        order: desc
-
+- name: posts
+  label: Мой блог
+  type: collection
+  path: posts
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
     fields:
-      - name: title
-        label: Заголовок
-        type: string
-        required: true
-
-      - name: date
-        label: Дата публикации
-        type: date
-        required: true
-
-      - name: category
-        label: Категория
-        type: select
-        options:
-          values:
-            - value: personal
-              label: Личное
-            - value: study
-              label: Учёба
-            - value: work
-              label: Работа
-            - value: 3d
-              label: 3D и Blender
-            - value: web
-              label: Веб-разработка
-
-      - name: cover
-        label: Обложка
-        type: image
-
-      - name: description
-        label: Краткое описание
-        type: text
-
-      - name: body
-        label: Текст публикации
-        type: rich-text
+    - title
+    - date
+    - category
+    primary: title
+    sort:
+    - date
+    - title
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: title
+    label: Заголовок
+    type: string
+    required: true
+  - name: date
+    label: Дата публикации
+    type: date
+    required: true
+  - name: category
+    label: Категория
+    type: select
+    options:
+      values:
+      - value: personal
+        label: Личное
+      - value: study
+        label: Учёба
+      - value: work
+        label: Работа
+      - value: 3d
+        label: 3D и Blender
+      - value: web
+        label: Веб-разработка
+  - name: cover
+    label: Обложка
+    type: image
+  - name: description
+    label: Краткое описание
+    type: text
+  - name: body
+    label: Текст публикации
+    type: rich-text
+- name: learning
+  label: Мой путь
+  type: file
+  path: learning.json
+  format: json
+  fields:
+  - name: entries
+    label: Учебные работы
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Название
+      type: string
+      required: true
+    - name: date
+      label: Дата
+      type: date
+      required: true
+    - name: source
+      label: Источник обучения
+      type: select
+      required: true
+      options:
+        values:
+        - value: uni
+          label: Университет
+        - value: self
+          label: Самостоятельно
+    - name: subject
+      label: Дисциплина или направление
+      type: string
+      required: true
+    - name: description
+      label: Описание и полученные навыки
+      type: text
+    - name: status
+      label: Статус
+      type: select
+      options:
+        values:
+        - value: progress
+          label: Изучаю
+        - value: done
+          label: Выполнено
+    - name: method
+      label: Методичка
+      type: file
+    - name: result
+      label: Файл результата
+      type: file
+    - name: link
+      label: Ссылка на результат
+      type: string
+    - name: cover
+      label: Фото результата
+      type: image
+- name: home
+  label: Главная страница
+  type: file
+  path: home.json
+  format: json
+  fields:
+  - name: greeting
+    label: Приветствие
+    type: string
+  - name: title
+    label: Заголовок
+    type: string
+  - name: description
+    label: Описание
+    type: text
+  - name: photo
+    label: Фотография
+    type: image
+  - name: technologies
+    label: Сейчас изучаю
+    type: string
+    list: true
+- name: projects
+  label: Проекты
+  type: file
+  path: projects.json
+  format: json
+  fields:
+  - name: entries
+    label: Работы
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Название
+      type: string
+      required: true
+    - name: category
+      label: Категория
+      type: select
+      options:
+        values:
+        - value: web
+          label: Веб
+        - value: 3d
+          label: 3D
+        - value: graphics
+          label: Графика
+        - value: games
+          label: Игры
+        - value: photo
+          label: Фото
+    - name: description
+      label: Описание
+      type: text
+    - name: cover
+      label: Обложка
+      type: image
+    - name: gallery
+      label: Галерея
+      type: image
+      list: true
+    - name: link
+      label: Ссылка
+      type: string
+- name: about
+  label: Обо мне
+  type: file
+  path: about.json
+  format: json
+  fields:
+  - name: title
+    label: Заголовок
+    type: string
+  - name: description
+    label: Описание
+    type: text
+  - name: photo
+    label: Фото
+    type: image
+  - name: technologies
+    label: Навыки
+    type: string
+    list: true
+- name: contact
+  label: Контакты
+  type: file
+  path: contact.json
+  format: json
+  fields:
+  - name: title
+    label: Заголовок
+    type: string
+  - name: description
+    label: Описание
+    type: text
+  - name: photo
+    label: Фото
+    type: image
+  - name: links
+    label: Ссылки
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Название
+      type: string
+    - name: url
+      label: Адрес
+      type: string

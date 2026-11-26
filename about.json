@@ -1,0 +1,12 @@
+{
+  "title": "Давай познакомимся ближе.",
+  "description": "Изучаю разработку, проектирование и цифровой дизайн.",
+  "photo": "img/photo.jpg",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Blender",
+    "Photoshop"
+  ]
+}

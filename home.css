@@ -1,0 +1,47 @@
+/* Стили только новых страниц */
+.home-page { color: #e0dcec; }
+.home-page .header { z-index: 20; }
+.home-page .menu li, .home-page .portfolio-list li { animation: none; width: auto; }
+.home-page .portfolio-list li { width: 160px; }
+.home-layout, .home-layout * { box-sizing: border-box; }
+.home-layout { max-width: 1080px; margin: 0 auto; padding: 45px 32px 90px; }
+.home-hero { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); align-items: center; gap: 64px; }
+.home-label { display: block; color: #b4a9eb; font-size: 12px; letter-spacing: .14em; margin-bottom: 20px; }
+.home-layout h1 { font-size: clamp(32px, 5vw, 58px); line-height: 1.12; margin: 0 0 24px; font-weight: 500; }
+.home-layout p { color: #b7b3c2; line-height: 1.7; font-size: 17px; max-width: 560px; }
+.home-portrait { width: 100%; max-height: 430px; aspect-ratio: 4/5; object-fit: cover; border-radius: 16px; }
+.home-link { color: #b4a9eb; text-decoration: none; display: inline-block; margin-top: 14px; }
+.home-link:hover { color: white; }
+.home-directions, .home-learning { margin-top: 64px; }
+ .home-study { border-top: 1px solid #302b38; margin-top: 24px; padding-top: 22px; }
+.home-study .home-label { margin-bottom: 12px; }
+.home-tags { display:flex; flex-wrap:wrap; gap:8px; }
+.home-tags span { border:1px solid #40364f; border-radius:7px; padding:7px 12px; font-size:14px; }
+.direction-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.direction-card { display:flex; flex-direction:column; gap:16px; padding:22px; background:#141218; border:1px solid #302b38; border-radius:14px; color:inherit; text-decoration:none; transition:background .2s,border-color .2s; }
+.direction-card:hover { background:#1c1725; border-color:#8059f9; }
+.direction-top,.direction-bottom,.activity-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.direction-symbol { color:#b4a9eb; font-size:26px; }
+.direction-top small,.direction-bottom { color:#aaa3b5; font-size:14px; }
+.direction-card h2 { font-size:23px; font-weight:500; }
+.direction-bottom span:last-child { color:#b4a9eb; font-size:22px; }
+.activity-heading h2 { font-size:26px; font-weight:500; }
+.activity-heading .home-link { margin:0; }
+.activity-row { display:grid; grid-template-columns:95px 1fr auto; align-items:center; gap:14px; padding:16px 0; border-bottom:1px solid #302b38; color:inherit; text-decoration:none; }
+.activity-row:hover { color:#b4a9eb; }
+.activity-row small { display:block; color:#aaa3b5; margin-top:5px; }
+.home-layout a:focus-visible { outline:2px solid #b4a9eb; outline-offset:4px; }
+.learning-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0; }
+.learning-filters button { background: #17141d; border: 1px solid #393044; color: #e0dcec; border-radius: 8px; padding: 10px 16px; cursor: pointer; font: inherit; }
+.learning-filters button[aria-pressed=true] { background: #8059f9; color: white; }
+.learning-group { border-bottom: 1px solid #393044; padding: 18px 0; }
+.learning-group summary { cursor: pointer; font-size: 21px; }
+.learning-entry { margin: 18px 0 18px 10px; padding: 12px 20px; border-left: 2px solid #8059f9; }
+.learning-entry h3 { margin: 8px 0; }
+.learning-entry a { color: #b4a9eb; margin-right: 18px; overflow-wrap: anywhere; }
+.learning-entry img { max-width: 220px; width: 100%; border-radius: 8px; display: block; margin-top: 12px; }
+@media(max-width: 768px) { .home-layout { padding: 24px 22px 110px; } .home-hero { grid-template-columns: 1fr; gap: 26px; } .home-portrait { max-width: 350px; max-height: 350px; } .home-directions, .home-learning { margin-top: 40px; } .home-page .menu { right: 20px; } }
+
+@media(max-width:520px){ .direction-grid{grid-template-columns:1fr;} .activity-row{grid-template-columns:70px 1fr auto;} .activity-heading{flex-wrap:wrap;} }
+
+.learning-group progress { display:block; width:100%; height:8px; accent-color:#8059f9; margin-top:12px; }
